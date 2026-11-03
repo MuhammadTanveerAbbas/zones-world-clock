@@ -14,30 +14,15 @@ export default function manifest(): MetadataRoute.Manifest {
 		categories: ["productivity", "utilities"],
 		icons: [
 			{
-				src: "/favicon.svg",
+				src: "/Fevicon.webp",
 				sizes: "any",
-				type: "image/svg+xml",
-			},
-			{
-				src: "/icon",
-				sizes: "32x32",
-				type: "image/png",
-			},
-			{
-				src: "/icon-192",
-				sizes: "192x192",
-				type: "image/png",
-			},
-			{
-				src: "/icon-512",
-				sizes: "512x512",
-				type: "image/png",
+				type: "image/webp",
 				purpose: "any",
 			},
 			{
-				src: "/icon-maskable",
-				sizes: "512x512",
-				type: "image/png",
+				src: "/Fevicon.webp",
+				sizes: "any",
+				type: "image/webp",
 				purpose: "maskable",
 			},
 		],

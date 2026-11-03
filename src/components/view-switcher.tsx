@@ -82,8 +82,8 @@ export function ViewSwitcher({
 					className="flex items-center gap-2 no-underline text-(--color-foreground) group"
 				>
 					<Logo
-						size={20}
-						className="transition-transform duration-500 group-hover:rotate-[360deg]"
+						size={32}
+						className="transition-transform duration-700 group-hover:rotate-[360deg] shrink-0 drop-shadow-sm"
 					/>
 					<span className="font-sans font-bold text-sm sm:text-base uppercase tracking-tight">
 						Zones

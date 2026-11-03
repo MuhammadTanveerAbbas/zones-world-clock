@@ -15,15 +15,9 @@ export const metadata: Metadata = {
 	title: "Zones World Clock",
 	description:
 		"A personal timezone dashboard for tracking time across the world.",
-	manifest: "/manifest.json",
 	icons: {
-		icon: [
-			{ url: "/icon", type: "image/png", sizes: "32x32" },
-			{ url: "/favicon.svg", type: "image/svg+xml" },
-			{ url: "/icon-192", sizes: "192x192", type: "image/png" },
-			{ url: "/icon-512", sizes: "512x512", type: "image/png" },
-		],
-		apple: [{ url: "/apple-icon", sizes: "180x180", type: "image/png" }],
+		icon: [{ url: "/Fevicon.webp", type: "image/webp" }],
+		apple: [{ url: "/Fevicon.webp", type: "image/webp" }],
 	},
 	appleWebApp: {
 		capable: true,
@@ -53,7 +47,8 @@ export default function RootLayout({
 					content="#ffffff"
 					media="(prefers-color-scheme: light)"
 				/>
-				<link rel="manifest" href="/manifest.json" />
+				<link rel="icon" href="/Fevicon.webp" type="image/webp" />
+				<link rel="apple-touch-icon" href="/Fevicon.webp" />
 			</head>
 			<body
 				className={`${inter.variable} ${GeistMono.variable} font-sans antialiased bg-(--color-background) text-(--color-foreground)`}
