@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="public/favicon.svg" alt="Zones World Clock Logo" width="80" height="80" />
+  <img src="public/Fevicon.webp" alt="Zones World Clock Logo" width="80" height="80" />
 
   # Zones World Clock
 
@@ -17,7 +17,7 @@
 
 ---
 
-Zones is a clean, fast, and fully client-side world clock dashboard. It solves the daily friction of tracking time across multiple cities and time zones — no accounts, no backend, no bloat. Built for remote teams, digital nomads, and anyone who works across time zones.
+Zones is a clean, fast, and fully client-side world clock dashboard. It solves the daily friction of tracking time across multiple cities and time zones no accounts, no backend, no bloat. Built for remote teams, digital nomads, and anyone who works across time zones.
 
 ## ✨ Features
 
@@ -193,13 +193,13 @@ Distributed under the MIT License. See `LICENSE` for more information.
 <div align="center">
 
 **Muhammad Tanveer Abbas**
-SaaS Developer | Building production-ready MVPs in 14–21 days
+
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-muhammadtanveerabbas.vercel.app-black?style=for-the-badge)](https://muhammadtanveerabbas.vercel.app)
 [![Twitter](https://img.shields.io/badge/Twitter-@m__tanveerabbas-1DA1F2?style=for-the-badge&logo=twitter)](https://x.com/m_tanveerabbas)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/muhammadtanveerabbas)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/MuhammadTanveerAbbas)
 
-*If this project helped you, please consider giving it a ⭐*
+If this project helped you, please consider giving it a star 🌟
 
 </div>
