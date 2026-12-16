@@ -151,29 +151,6 @@ This project is deployed on **Vercel**.
 2. Connect your GitHub account
 3. Deploy no environment variables needed
 
-## 🗺 Roadmap
-
-- [x] 4 view modes (Stack, Scroll, Grid, Compact)
-- [x] Time scrubber with 30-minute snap intervals
-- [x] Ambient time-of-day gradients
-- [x] Full IANA timezone search
-- [x] Drag-to-reorder zones
-- [x] Dark / Light theme
-- [x] Haptic feedback support
-- [x] Keyboard shortcuts
-- [x] PWA / installable app
-- [x] Export / share timezone sets
-- [x] Live seconds with tabular-nums
-- [x] Fractional timezone offsets (India +5:30, Nepal +5:45, etc.)
-- [x] DST transition indicators
-- [x] Meeting time finder with overlap calculation
-- [x] Business hours heatmap per zone
-- [x] NASA EPIC Earth backdrop
-- [x] Day/night terminator glyphs
-- [x] 21 synthesized ambient sounds + 2 recorded tracks
-- [x] Sound-reactive overlay glow
-- [x] Copy-formatted time export (plain text & Markdown)
-
 ## 🤝 Contributing
 
 Contributions are welcome! Feel free to:
@@ -189,11 +166,6 @@ Contributions are welcome! Feel free to:
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ## 👨‍💻 Built by Muhammad Tanveer Abbas
-
-<div align="center">
-
-**Muhammad Tanveer Abbas**
-
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-muhammadtanveerabbas.vercel.app-black?style=for-the-badge)](https://muhammadtanveerabbas.vercel.app)
 [![Twitter](https://img.shields.io/badge/Twitter-@m__tanveerabbas-1DA1F2?style=for-the-badge&logo=twitter)](https://x.com/m_tanveerabbas)
