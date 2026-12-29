@@ -6,7 +6,7 @@ export function Logo({
 }: { size?: number; className?: string }) {
 	return (
 		<Image
-			src="/Globe Logo.png"
+			src="/images/globe-logo.png"
 			alt="Zones Globe Logo"
 			width={size}
 			height={size}

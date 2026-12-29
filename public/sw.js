@@ -1,5 +1,5 @@
-const CACHE_NAME = "zones-clock-v1";
-const STATIC_ASSETS = ["/", "/favicon.svg", "/manifest.json"];
+const CACHE_NAME = "zones-clock-v2";
+const STATIC_ASSETS = ["/", "/manifest.webmanifest", "/Fevicon.webp"];
 
 self.addEventListener("install", (event) => {
 	event.waitUntil(

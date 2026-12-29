@@ -90,6 +90,13 @@ export default function Home() {
 	const [showSearch, setShowSearch] = useState(false);
 	const [showCommandPalette, setShowCommandPalette] = useState(false);
 	const [showSharePanel, setShowSharePanel] = useState(false);
+	// The page is prerendered at build time, so the live clock must not be
+	// part of the first render: server time and client time always differ.
+	const [mounted, setMounted] = useState(false);
+
+	useEffect(() => {
+		setMounted(true);
+	}, []);
 
 	useEffect(() => {
 		if (typeof window === "undefined" || !window.location.hash) return;
@@ -147,6 +154,9 @@ export default function Home() {
 
 	return (
 		<div className="flex flex-col h-dvh">
+			<h1 className="sr-only">
+				Zones World Clock: timezone dashboard with Pomodoro focus timer
+			</h1>
 			<ViewSwitcher
 				current={viewMode}
 				onChange={setViewMode}
@@ -161,7 +171,7 @@ export default function Home() {
 					<main className="flex flex-col">
 						<ErrorBoundary>
 							<AnimatePresence mode="wait">
-								{zones.length === 0 ? (
+								{!mounted ? null : zones.length === 0 ? (
 									<motion.div
 										key="empty"
 										initial={{ opacity: 0, y: 8 }}

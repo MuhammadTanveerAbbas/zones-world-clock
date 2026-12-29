@@ -1,0 +1,20 @@
+# Zones World Clock
+
+> A personal timezone dashboard for tracking time across the world, with a Pomodoro focus timer and productivity analytics.
+
+Zones World Clock is a free, installable web app. It shows the current time in several cities at once, lets you scrub time up to 12 hours forward or backward, finds overlapping working hours for meetings, and includes a Pomodoro timer with a dashboard. There is no account and no backend. All settings stay in the browser's local storage.
+
+## Pages
+
+- [Home](https://zone-world-clock.vercel.app/): the live world clock dashboard
+- [About](https://zone-world-clock.vercel.app/about): what the app does, who built it, and how data is handled
+
+## Docs
+
+- [README](https://github.com/MuhammadTanveerAbbas/zones-world-clock#readme): features, setup, scripts, and project structure
+- [License](https://github.com/MuhammadTanveerAbbas/zones-world-clock/blob/main/LICENSE): MIT
+
+## Source
+
+- [GitHub repository](https://github.com/MuhammadTanveerAbbas/zones-world-clock)
+- [Author](https://muhammadtanveerabbas.vercel.app)

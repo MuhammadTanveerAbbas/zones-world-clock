@@ -2,13 +2,15 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
 	return {
+		id: "/",
 		name: "Zones World Clock",
 		short_name: "Zones",
 		description:
-			"A premium timezone dashboard with Pomodoro timer and productivity analytics.",
+			"A personal timezone dashboard for tracking time across the world, with a Pomodoro focus timer and productivity analytics.",
 		start_url: "/",
+		scope: "/",
 		display: "standalone",
-		background_color: "#ffffff",
+		background_color: "#0a0a0a",
 		theme_color: "#0a0a0a",
 		orientation: "portrait-primary",
 		categories: ["productivity", "utilities"],
@@ -26,6 +28,5 @@ export default function manifest(): MetadataRoute.Manifest {
 				purpose: "maskable",
 			},
 		],
-		screenshots: [],
 	};
 }

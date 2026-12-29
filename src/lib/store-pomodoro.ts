@@ -141,7 +141,7 @@ export function sendCompletionNotification(mode: PomodoroMode) {
 		};
 		new Notification(titles[mode], {
 			body: mode === "focus" ? "Time for a break." : "Ready to focus?",
-			icon: "/favicon.svg",
+			icon: "/Fevicon.webp",
 		});
 	}
 }

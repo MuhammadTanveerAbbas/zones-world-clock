@@ -37,13 +37,6 @@ export function useZonesStore() {
 		() => store.setState({ ambientMode: !store.getState().ambientMode }),
 		[],
 	);
-	const toggleEarthBackdrop = useCallback(
-		() =>
-			store.setState({
-				earthBackdrop: !store.getState().earthBackdrop,
-			}),
-		[],
-	);
 	const setWorkingHours = useCallback(
 		(hours: { start: number; end: number }) =>
 			store.setState({ workingHours: hours }),
@@ -70,7 +63,6 @@ export function useZonesStore() {
 		removeZone,
 		reorderZones,
 		toggleAmbientMode,
-		toggleEarthBackdrop,
 		setWorkingHours,
 		exportZonesJson,
 		getZonesShareUrl,

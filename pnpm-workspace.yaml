@@ -1,6 +1,10 @@
 packages:
   - "."
 
+overrides:
+  # Next.js pins an older postcss with open advisories. Same major, patch only.
+  postcss: 8.5.35
+
 allowBuilds:
   '@biomejs/biome': true
   sharp: true

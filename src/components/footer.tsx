@@ -105,7 +105,7 @@ export function Footer() {
 					Zones
 				</span>
 			</a>
-			<div className="flex items-center gap-1.5 sm:gap-2 ml-auto">
+			<div className="flex items-center gap-1.5 sm:gap-2">
 				{LINKS.map((link) => (
 					<a
 						key={link.label}
