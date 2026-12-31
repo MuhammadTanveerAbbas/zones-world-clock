@@ -362,5 +362,4 @@ Released under the MIT license. See [LICENSE](LICENSE).
 <a href="https://tanveer-resume.netlify.app"><img src="https://api.iconify.design/lucide/file-text.svg?color=%230EA5E9" width="14" height="14" alt=""> Resume</a> ·
 <a href="https://linkedin.com/in/muhammadtanveerabbas"><img src="https://api.iconify.design/mdi/linkedin.svg?color=%230A66C2" width="14" height="14" alt=""> LinkedIn</a> ·
 <a href="https://github.com/muhammadtanveerabbas"><img src="https://api.iconify.design/mdi/github.svg?color=%23181717" width="14" height="14" alt=""> GitHub</a> ·
-<a href="https://x.com/m_tanveerabbas"><img src="https://api.iconify.design/simple-icons/x.svg?color=%23000000" width="14" height="14" alt=""> X</a> ·
-<a href="https://github.com/MuhammadTanveerAbbas/zones-world-clock/pulls"><img src="https://api.iconify.design/lucide/code.svg?color=%23F97316" width="14" height="14" alt=""> Contribute</a>
+<a href="https://x.com/m_tanveerabbas"><img src="https://api.iconify.design/simple-icons/x.svg?color=%23000000" width="14" height="14" alt=""> X</a>
